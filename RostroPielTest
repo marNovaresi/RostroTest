@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tests de tipo de piel</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #0e7c13, #05180b);
+  padding: 10px;
+  margin: 0;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+}
+
+.card {
+  background: rgb(147, 223, 137);
+  padding: 15px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+  text-align: center;
+  font-size: 20px;
+}
+
+h3 {
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+p {
+  font-weight: bold;
+  font-size: 15px;
+}
+
+label {
+  display: block;
+  background: #f9f9f9;
+  padding: 12px;
+  margin: 6px 0;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+input[type="radio"] {
+  margin-right: 10px;
+  transform: scale(1.2);
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* efecto al tocar */
+button:hover {
+  background: linear-gradient(135deg, #16a34a, #15803d);
+}
+
+/* efecto cuando clickeás */
+button:active {
+  transform: scale(0.97);
+}
+
+.resultado {
+  margin-top: 15px;
+  padding: 15px;
+  background: #eef2ff;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.principal {
+  font-size: 18px;
+  font-weight: bold;
+  color: #4f46e5;
+}
+
+.secundario {
+  margin-top: 8px;
+  color: #555;
+}
+
+/* 📱 AJUSTES SOLO PARA CELULAR */
+@media (max-width: 600px) {
+
+  body {
+    padding: 8px;
+  }
+
+  .card {
+    padding: 12px;
+  }
+
+  h1, h2 {
+    font-size: 18px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+
+  label {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  button {
+    font-size: 15px;
+    padding: 12px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- ================= ENCUESTA 1 ================= -->
+<div class="card">
+
+<h1>Test de tipo de piel</h1>
+<h1>Primera encuesta</h1>
+<form id="quizForm1">
+
+<p>¿Tenés brillo en nariz, mentón, frente o pómulos?</p>
+<label><input type="radio" name="p1" value="20"> Sí</label>
+<label><input type="radio" name="p1" value="10"> No</label>
+
+<p>¿Tenés poros dilatados?</p>
+<label><input type="radio" name="p2" value="20"> Sí</label>
+<label><input type="radio" name="p2" value="10"> No</label>
+
+<p>¿Tenés telangiectasias en pómulos?</p>
+<label><input type="radio" name="p3" value="20"> Sí</label>
+<label><input type="radio" name="p3" value="10"> No</label>
+
+<p>¿Tenés la nariz enrojecida o con telangiectasias?</p>
+<label><input type="radio" name="p4" value="30"> Sí</label>
+<label><input type="radio" name="p4" value="10"> No</label>
+
+<p>Piel al tacto (dedo pulgar e índice) ¿Es fina o gruesa?</p>
+<label><input type="radio" name="p5" value="10"> Fina</label>
+<label><input type="radio" name="p5" value="20"> Gruesa</label>
+
+<p>Al tacto, ¿es elástica?</p>
+<label><input type="radio" name="p6" value="10"> Elástica</label>
+<label><input type="radio" name="p6" value="20"> Poca elasticidad</label>
+
+<p>¿Cómo sentís la piel?</p>
+<label><input type="radio" name="p7" value="20"> Áspera</label>
+<label><input type="radio" name="p7" value="10"> Suave</label>
+
+<p>¿Tenés arrugas?</p>
+<label><input type="radio" name="p8" value="0"> No</label>
+<label><input type="radio" name="p8" value="20"> Algunas</label>
+<label><input type="radio" name="p8" value="30"> Muchas</label>
+
+<p>¿Te enrojeces con calor?(Apenas entra a un lugar)</p>
+<label><input type="radio" name="p9" value="20"> Sí</label>
+<label><input type="radio" name="p9" value="0"> No</label>
+
+<p>¿Te enrojeces al sol?(Apenas al entrar en contacto no despues de 1 hora)</p>
+<label><input type="radio" name="p10" value="20"> Sí</label>
+<label><input type="radio" name="p10" value="0"> No</label>
+
+<p>¿Te enrojeces con alcohol?</p>
+<label><input type="radio" name="p11" value="20"> Sí</label>
+<label><input type="radio" name="p11" value="0"> No</label>
+
+<p>¿Te enrojeces cuando estás nerviosa/o?</p>
+<label><input type="radio" name="p12" value="20"> Sí</label>
+<label><input type="radio" name="p12" value="0"> No</label>
+
+<p>¿Tenés comedones en el rostro?</p>
+<label><input type="radio" name="p13" value="30"> Sí</label>
+<label><input type="radio" name="p13" value="0"> No</label>
+
+<p>¿Tenés comedones en pecho/espalda?</p>
+<label><input type="radio" name="p14" value="0"> No</label>
+<label><input type="radio" name="p14" value="30"> En uno</label>
+<label><input type="radio" name="p14" value="50"> En ambos</label>
+
+<p>¿Tolerás cosméticos?</p>
+<label><input type="radio" name="p15" value="0"> Sí</label>
+<label><input type="radio" name="p15" value="20"> Algunos irritan</label>
+<label><input type="radio" name="p15" value="50"> No tolero</label>
+
+<p>¿Tenés cuero cabelludo oleoso?</p>
+<label><input type="radio" name="p16" value="0"> No</label>
+<label><input type="radio" name="p16" value="20"> Un poco</label>
+<label><input type="radio" name="p16" value="30"> Mucho</label>
+
+<p>¿Tenés caspa o picazón?</p>
+<label><input type="radio" name="p17" value="20"> Sí</label>
+<label><input type="radio" name="p17" value="0"> No</label>
+
+<p>¿Tenés el cabello opaco?</p>
+<label><input type="radio" name="p18" value="20"> Sí</label>
+<label><input type="radio" name="p18" value="0"> No</label>
+
+<button type="button" onclick="calcular1()">Ver resultado</button>
+
+</form>
+
+<div class="resultado" id="resultado1"></div>
+
+<button onclick="reiniciar1()">Volver a intentar</button>
+
+</div>
+
+<!-- ================= ENCUESTA 2 ================= -->
+<div class="card">
+
+<h1>Segunda encuesta</h1>
+
+<form id="form2">
+
+<!-- (ACÁ ESTÁ EXACTAMENTE TU ENCUESTA 2 SIN CAMBIOS) -->
+
+<!-- GRASA -->
+<h3>Piel grasa</h3>
+<p>¿Acné en la pubertad?</p>
+<label><input type="radio" name="g1" value="si"> Sí</label>
+<label><input type="radio" name="g1" value="no"> No</label>
+
+<p>¿Pelo grasoso?</p>
+<label><input type="radio" name="g2" value="si"> Sí</label>
+<label><input type="radio" name="g2" value="no"> No</label>
+
+<p>¿Zona T grasosa al despertar?</p>
+<label><input type="radio" name="g3" value="si"> Sí</label>
+<label><input type="radio" name="g3" value="no"> No</label>
+
+<p>¿El maquillaje dura poco?</p>
+<label><input type="radio" name="g4" value="si"> Sí</label>
+<label><input type="radio" name="g4" value="no"> No</label>
+
+<p>¿El papel tissue se mancha con oleosidad de la piel?</p>
+<label><input type="radio" name="g5" value="si"> Sí</label>
+<label><input type="radio" name="g5" value="no"> No</label>
+
+<!-- SECA -->
+<h3>Piel seca</h3>
+<p>¿Pelo seco y quebradizo?</p>
+<label><input type="radio" name="s1" value="si"> Sí</label>
+<label><input type="radio" name="s1" value="no"> No</label>
+
+<p>¿Piel dura o escamosa?</p>
+<label><input type="radio" name="s2" value="si"> Sí</label>
+<label><input type="radio" name="s2" value="no"> No</label>
+
+<p>¿Piel tirante después del baño?</p>
+<label><input type="radio" name="s3" value="si"> Sí</label>
+<label><input type="radio" name="s3" value="no"> No</label>
+
+<p>¿Poco o nada de acné?</p>
+<label><input type="radio" name="s4" value="si"> Sí</label>
+<label><input type="radio" name="s4" value="no"> No</label>
+
+<!-- SENSIBLE -->
+<h3>Piel sensible</h3>
+<p>¿Más de 35 años?</p>
+<label><input type="radio" name="sen1" value="si"> Sí</label>
+<label><input type="radio" name="sen1" value="no"> No</label>
+
+<p>¿Manchas o rojeces?</p>
+<label><input type="radio" name="sen2" value="si"> Sí</label>
+<label><input type="radio" name="sen2" value="no"> No</label>
+
+<p>¿Líneas de expresión?</p>
+<label><input type="radio" name="sen3" value="si"> Sí</label>
+<label><input type="radio" name="sen3" value="no"> No</label>
+
+<p>¿El tono es amarillento o pálido?</p>
+<label><input type="radio" name="sen4" value="si"> Sí</label>
+<label><input type="radio" name="sen4" value="no"> No</label>
+
+<p>¿La piel está flácida?</p>
+<label><input type="radio" name="sen5" value="si"> Sí</label>
+<label><input type="radio" name="sen5" value="no"> No</label>
+
+<!-- NORMAL -->
+<h3>Piel normal</h3>
+<p>¿La piel es uniforme?</p>
+<label><input type="radio" name="n1" value="si"> Sí</label>
+<label><input type="radio" name="n1" value="no"> No</label>
+
+<p>¿Los poros son casi imperceptibles?</p>
+<label><input type="radio" name="n2" value="si"> Sí</label>
+<label><input type="radio" name="n2" value="no"> No</label>
+
+<p>¿No tenemos acné?</p>
+<label><input type="radio" name="n3" value="si"> Sí</label>
+<label><input type="radio" name="n3" value="no"> No</label>
+
+<p>¿El pelo se mantiene limpio al otro día después del lavado?</p>
+<label><input type="radio" name="n4" value="si"> Sí</label>
+<label><input type="radio" name="n4" value="no"> No</label>
+
+<p>¿La piel no se irrita fácilmente?</p>
+<label><input type="radio" name="n5" value="si"> Sí</label>
+<label><input type="radio" name="n5" value="no"> No</label>
+
+<!-- MIXTA -->
+<h3>Piel mixta</h3>
+<p>¿Zona T grasa pero mejillas secas o normales?</p>
+<label><input type="radio" name="m1" value="si"> Sí</label>
+<label><input type="radio" name="m1" value="no"> No</label>
+
+<p>¿Grasa en zonas de barbilla y alrededor de mandibula pero seca en el resto de la cara?</p>
+<label><input type="radio" name="m2" value="si"> Sí</label>
+<label><input type="radio" name="m2" value="no"> No</label>
+
+<button type="button" onclick="calcular2()">Ver resultado</button>
+
+</form>
+
+<div id="resultado2" class="resultado"></div>
+<button onclick="reiniciar2()">Volver a intentar</button>
+
+</div>
+
+</div>
+
+<script>
+// ENCUESTA 1
+function calcular1() {
+  let total = 0;
+
+  for (let i = 1; i <= 18; i++) {
+    let r = document.querySelector(`#quizForm1 input[name="p${i}"]:checked`);
+    if (!r) {
+      alert("Respondé todas las preguntas");
+      return;
+    }
+    total += parseInt(r.value);
+  }
+
+  let tipo = "";
+
+  if (total >= 70 && total <= 100) tipo = "Eudérmica";
+  else if (total <= 160) tipo = "Alípida deshidratada";
+  else if (total <= 240) tipo = "Grasa acneica";
+  else if (total <= 270) tipo = "Sensible alípida";
+  else tipo = "Sensible seborreica";
+
+  document.getElementById("resultado1").innerText =
+    "Puntaje: " + total + " → Tipo de piel: " + tipo;
+}
+
+function reiniciar1() {
+  document.querySelectorAll('#quizForm1 input').forEach(r => r.checked = false);
+  document.getElementById("resultado1").innerText = "";
+}
+
+// ENCUESTA 2
+function calcular2() {
+  let puntos = {grasa:0,seca:0,sensible:0,normal:0,mixta:0};
+
+  document.querySelectorAll('#form2 input:checked').forEach(r => {
+    if (r.value === "si") {
+      let name = r.name;
+
+      if (name.startsWith("g")) puntos.grasa++;
+      if (name.startsWith("s") && !name.startsWith("sen")) puntos.seca++;
+      if (name.startsWith("sen")) puntos.sensible++;
+      if (name.startsWith("n")) puntos.normal++;
+      if (name.startsWith("m")) puntos.mixta++;
+    }
+  });
+
+  let ordenados = Object.entries(puntos).sort((a,b)=>b[1]-a[1]);
+
+  document.getElementById("resultado2").innerHTML =
+    `<div class="principal">Piel principal: ${ordenados[0][0]}</div>
+     <div class="secundario">Tendencia: ${ordenados[1][0]}</div>`;
+}
+
+function reiniciar2() {
+  document.querySelectorAll('#form2 input').forEach(r => r.checked = false);
+  document.getElementById("resultado2").innerHTML = "";
+}
+</script>
+
+</body>
+</html>
